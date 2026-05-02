@@ -1,5 +1,3 @@
-# UgandaEMR Sync Module
-
 [![License](https://img.shields.io/badge/license-MPL%202.0-brightgreen.svg)](https://opensource.org/licenses/MPL-2.0)
 [![OpenMRS](https://img.shields.io/badge/OpenMRS-2.7%2B-blue.svg)](https://openmrs.org)
 [![Version](https://img.shields.io/badge/version-2.0.6--SNAPSHOT-orange.svg)](https://github.com/METS-Programme/openmrs-module-ugandaemr-sync)
